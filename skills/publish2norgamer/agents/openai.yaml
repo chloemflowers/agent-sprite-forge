@@ -1,0 +1,7 @@
+interface:
+  display_name: "Publish to NorGamer"
+  short_description: "Host a finished browser game and submit it to NorGamer"
+  default_prompt: "Use $publish2norgamer to help me host my finished game and publish it to NorGamer."
+
+policy:
+  allow_implicit_invocation: false

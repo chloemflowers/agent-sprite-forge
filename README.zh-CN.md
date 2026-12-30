@@ -11,6 +11,10 @@
 </p>
 
 <p align="center">
+  <a href="https://norgamer.com/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=agent-sprite-forge"><img src="https://img.shields.io/badge/Publish%20your%20game-NorGamer-6d5dfc" alt="将你的游戏发布到 NorGamer" /></a>
+</p>
+
+<p align="center">
   <strong>让 AI agent 做 2D 游戏美术的 skills：角色、动作、地图，还有用浏览器就能玩的游戏。</strong>
   <br />
   Claude Code、Codex、Grok、Antigravity 都能用。<a href="#只订一家-ai-就能做">只订一家 AI 就能做</a>，不用 API key。
@@ -319,6 +323,24 @@ show me four manners to choose from.
   <br />
   <a href="./docs/showcase.md">更早的游戏和素材 →</a>
 </p>
+
+<a id="publish-to-norgamer"></a>
+
+## Publish your game to NorGamer / 发布到 NorGamer
+
+把做好的浏览器游戏分享到 [NorGamer](https://norgamer.com/?utm_source=github&utm_medium=readme&utm_campaign=agent-sprite-forge)，这是一个 AI 浏览器游戏展示网站。从本仓库安装发布技能，然后对你的智能体说：“把我的游戏发布到 NorGamer。”它会帮你托管游戏，并在你确认后提交公开链接。无需 NorGamer 账号。
+
+```bash
+python tools/install_skills.py --apply --host claude --skills publish2norgamer
+```
+
+如果游戏已经上线，可在本仓库中运行（加上 `--dry-run` 可先预览）：
+
+```bash
+python tools/publish_to_norgamer.py --url "https://my-user.github.io/my-game/" --title "Moon Fox" --description "引导小狐狸穿过月光森林，收集所有星星。" --author "@my-user" --tags "platformer,pixel art" --made-with-asf
+```
+
+免费托管步骤和 MCP 配置见[发布技能](./skills/publish2norgamer/SKILL.md)。
 
 ## 所有页面
 

@@ -11,6 +11,10 @@ Languages: [English](./README.md) | [繁體中文](./README.zh-TW.md) | [简体�
 </p>
 
 <p align="center">
+  <a href="https://norgamer.com/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=agent-sprite-forge"><img src="https://img.shields.io/badge/Publish%20your%20game-NorGamer-6d5dfc" alt="Publish your game to NorGamer" /></a>
+</p>
+
+<p align="center">
   <strong>Agent skills that turn a request into 2D game art: characters, moves, maps, and whole games you can play in the browser.</strong>
   <br />
   For Claude Code, Codex, Grok and Antigravity. <a href="#one-ai-subscription-is-enough">One AI subscription is enough</a>, and you need no API key.
@@ -321,6 +325,24 @@ The game in the film is ours, [HUNDRED BONES](https://bones.suixu.ai/?lang=en&fr
   <br />
   <a href="./docs/showcase.md">Earlier games and pieces →</a>
 </p>
+
+<a id="publish-to-norgamer"></a>
+
+## Publish your game to NorGamer / 发布到 NorGamer
+
+Share a finished browser game on [NorGamer](https://norgamer.com/?utm_source=github&utm_medium=readme&utm_campaign=agent-sprite-forge), a gallery of AI-made browser games. Install the publishing skill from this repository, then tell your agent: "Publish my game to NorGamer." It helps you host the game and submits the public link after you approve. No NorGamer account is needed.
+
+```bash
+python tools/install_skills.py --apply --host claude --skills publish2norgamer
+```
+
+If the game is already online, run from this repository (add `--dry-run` to preview):
+
+```bash
+python tools/publish_to_norgamer.py --url "https://my-user.github.io/my-game/" --title "Moon Fox" --description "Guide a little fox through a moonlit forest to collect every star." --author "@my-user" --tags "platformer,pixel art" --made-with-asf
+```
+
+See the [publishing skill](./skills/publish2norgamer/SKILL.md) for free hosting steps and MCP setup.
 
 ## All pages
 
