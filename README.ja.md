@@ -184,7 +184,7 @@ every drawing clean on the sprite's own dots. Show me the frames you chose befor
 **1. インストール。** Claude Code ではプラグインとして：
 
 ```bash
-claude plugin marketplace add 0x0funky/agent-sprite-forge --sparse .claude-plugin skills
+claude plugin marketplace add chloemflowers/agent-sprite-forge --sparse .claude-plugin skills
 claude plugin install agent-sprite-forge@agent-sprite-forge
 python -m pip install "numpy>=1.26" "Pillow>=10.1" "scipy>=1.11"
 ```
@@ -192,7 +192,7 @@ python -m pip install "numpy>=1.26" "Pillow>=10.1" "scipy>=1.11"
 Codex、Grok、Antigravity では：
 
 ```bash
-git clone https://github.com/0x0funky/agent-sprite-forge.git
+git clone https://github.com/chloemflowers/agent-sprite-forge.git
 cd agent-sprite-forge
 python -m pip install -r requirements.txt
 python tools/install_skills.py --apply --host codex    # Grok は --host grok、Antigravity は --host agents
